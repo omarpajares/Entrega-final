@@ -1,0 +1,164 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #b6ae9f;
+  color: #000;
+  font-family: sans-serif;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
+  padding: 6rem;
+}
+main h1 {
+  font-size: 8rem;
+  padding: 1rem;
+}
+main h2 {
+  font-size: 2rem;
+  padding: 0.1rem;
+}
+main .contenedor-de-boxes {
+  padding: 5rem;
+}
+main .contenedor-de-boxes .box-01,
+main .contenedor-de-boxes .box-02,
+main .contenedor-de-boxes .box-03,
+main .contenedor-de-boxes .box-04 {
+  border-radius: 100px;
+  padding: 1rem;
+  margin-top: 1rem;
+  font-weight: bold;
+  background-color: #c5c7bc;
+  border: 5px solid #000;
+  font-size: 2rem;
+}
+
+section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1rem;
+}
+section .representativa img {
+  width: 80%;
+  max-width: 700px;
+  height: auto;
+  border: 10px solid #000;
+  border-radius: 30px;
+  margin-bottom: 40px;
+}
+
+.productos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 40px;
+  text-align: center;
+  width: 100%;
+}
+.productos .producto-item img {
+  width: 100%;
+  max-width: 300px;
+  height: 600px;
+  object-fit: cover;
+  border: 10px solid #000;
+  border-radius: 12px;
+  display: block;
+  margin: 0 auto;
+}
+.productos .btn-add {
+  background-color: #fbf3d1;
+  color: #000;
+  border: 3px solid #000;
+  padding: 0.5rem 1rem;
+  border-radius: 10px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.ubicaciones {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 2rem;
+  width: 100%;
+}
+.ubicaciones .sucursal {
+  text-align: center;
+}
+.ubicaciones .sucursal .ubicacion-img img {
+  width: 100%;
+  max-width: 700px;
+  height: 500px;
+  object-fit: cover;
+  border: 10px solid #000;
+  border-radius: 12px;
+  display: block;
+  margin: 0 auto;
+}
+
+footer {
+  margin-top: 3rem;
+}
+footer .redes-sociales {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px 0;
+  background-color: #fbf3d1;
+  border-top: 5px solid #000;
+}
+footer .redes-sociales .red-social {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+  transition: transform 0.2s ease;
+}
+footer .redes-sociales .red-social:hover {
+  transform: scale(1.15);
+}
+
+@media (max-width: 992px) {
+  main {
+    padding: 4rem 2rem;
+  }
+  main h1 {
+    font-size: 5rem;
+  }
+  .ubicaciones .sucursal .ubicacion-img img {
+    max-width: 550px;
+    height: 350px;
+  }
+}
+@media (max-width: 600px) {
+  main {
+    padding: 2rem 1rem;
+  }
+  main h1 {
+    font-size: 3rem;
+  }
+  main h2 {
+    font-size: 1.2rem;
+  }
+  section .representativa img {
+    width: 95%;
+    border-width: 5px;
+  }
+  .ubicaciones .sucursal .ubicacion-img img {
+    max-width: 95%;
+    height: 260px;
+  }
+  .productos .producto-item img {
+    height: 260px;
+  }
+}
+
+/*# sourceMappingURL=main.css.map */
